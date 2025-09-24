@@ -22,8 +22,9 @@ Permite generar representaciones vectoriales (*embeddings*) para texto en modo *
 
 ### 1. Clonar y ejecutar el script de setup
 ```bash
-chmod +x setup_embedder.sh
-./setup_embedder.sh
+git clone https://github.com/metalback/embedding-gemma.git
+cd embedding-gemma
+docker compose up --build
 ````
 
 Esto construirá la imagen `gemma-embedder` y levantará el contenedor en el puerto **8000**.
