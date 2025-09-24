@@ -1,0 +1,7 @@
+version: "3.9"
+services:
+  embedder:
+    build: ./embedder
+    container_name: embedder
+    ports:
+      - "9000:8000"
